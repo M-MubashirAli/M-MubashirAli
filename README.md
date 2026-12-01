@@ -1,4 +1,4 @@
-[![MasterHead](https://wallpapercave.com/wp/wp10167101.jpg)](https://mubashirali.net)
+[![MasterHead]([https://wallpapercave.com/wp/wp10167101.jpg](https://wallpapercave.com/wp/wp10167101.jpg))](https://mubashirali.net)
 
 
 <h1 align="center">Hi 👋, I'm M Mubashir Ali</h1>
