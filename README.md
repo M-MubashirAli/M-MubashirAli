@@ -2,7 +2,7 @@
 
 
 <h1 align="center">Hi 👋, I'm M Mubashir Ali</h1>
-<h3 align="center">A passionate full stack developer from Pakistan.</h3>
+<h3 align="center">A passionate full stack developer from USA</h3>
 <img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:1358/1*yw0TnheAGN-LPneDaTlaxw.gif"/>
 
 - 👨‍💻 All of my projects are available at [www.mubashirali.net](www.mubashirali.net)
